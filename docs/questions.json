@@ -1,0 +1,1550 @@
+{
+  "title": "100 Practice Questions — IT & Network Fundamentals",
+  "source": "docs/questions.pdf",
+  "totalQuestions": 100,
+  "groupSize": 20,
+  "groups": [
+    {
+      "id": "group-1",
+      "groupNumber": 1,
+      "startQuestion": 1,
+      "endQuestion": 20,
+      "questionIds": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7",
+        "q8",
+        "q9",
+        "q10",
+        "q11",
+        "q12",
+        "q13",
+        "q14",
+        "q15",
+        "q16",
+        "q17",
+        "q18",
+        "q19",
+        "q20"
+      ]
+    },
+    {
+      "id": "group-2",
+      "groupNumber": 2,
+      "startQuestion": 21,
+      "endQuestion": 40,
+      "questionIds": [
+        "q21",
+        "q22",
+        "q23",
+        "q24",
+        "q25",
+        "q26",
+        "q27",
+        "q28",
+        "q29",
+        "q30",
+        "q31",
+        "q32",
+        "q33",
+        "q34",
+        "q35",
+        "q36",
+        "q37",
+        "q38",
+        "q39",
+        "q40"
+      ]
+    },
+    {
+      "id": "group-3",
+      "groupNumber": 3,
+      "startQuestion": 41,
+      "endQuestion": 60,
+      "questionIds": [
+        "q41",
+        "q42",
+        "q43",
+        "q44",
+        "q45",
+        "q46",
+        "q47",
+        "q48",
+        "q49",
+        "q50",
+        "q51",
+        "q52",
+        "q53",
+        "q54",
+        "q55",
+        "q56",
+        "q57",
+        "q58",
+        "q59",
+        "q60"
+      ]
+    },
+    {
+      "id": "group-4",
+      "groupNumber": 4,
+      "startQuestion": 61,
+      "endQuestion": 80,
+      "questionIds": [
+        "q61",
+        "q62",
+        "q63",
+        "q64",
+        "q65",
+        "q66",
+        "q67",
+        "q68",
+        "q69",
+        "q70",
+        "q71",
+        "q72",
+        "q73",
+        "q74",
+        "q75",
+        "q76",
+        "q77",
+        "q78",
+        "q79",
+        "q80"
+      ]
+    },
+    {
+      "id": "group-5",
+      "groupNumber": 5,
+      "startQuestion": 81,
+      "endQuestion": 100,
+      "questionIds": [
+        "q81",
+        "q82",
+        "q83",
+        "q84",
+        "q85",
+        "q86",
+        "q87",
+        "q88",
+        "q89",
+        "q90",
+        "q91",
+        "q92",
+        "q93",
+        "q94",
+        "q95",
+        "q96",
+        "q97",
+        "q98",
+        "q99",
+        "q100"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "originalNumber": 1,
+      "question": "What is the primary mission of a Security Operations Center (SOC)?",
+      "options": [
+        "To monitor, detect, investigate and respond to security threats.",
+        "To maintain network uptime, capacity and service performance.",
+        "To manage user accounts, software licenses and IT asset inventories.",
+        "To develop application features and deploy infrastructure changes."
+      ],
+      "correctAnswer": "To monitor, detect, investigate and respond to security threats.",
+      "explanation": "A SOC focuses on protecting confidentiality, integrity and availability by identifying malicious or suspicious activity.",
+      "sourceReference": "questions.pdf#Q1"
+    },
+    {
+      "id": "q2",
+      "originalNumber": 2,
+      "question": "What is the primary mission of a Network Operations Center (NOC)?",
+      "options": [
+        "To define security policies and approve access-control exceptions.",
+        "To maintain network and service availability, reliability and performance.",
+        "To monitor, investigate and respond to security threats.",
+        "To perform forensic analysis of malware and compromised endpoints."
+      ],
+      "correctAnswer": "To maintain network and service availability, reliability and performance.",
+      "explanation": "A NOC handles outages, latency, capacity and infrastructure health. Its focus differs from the SOC's security mission.",
+      "sourceReference": "questions.pdf#Q2"
+    },
+    {
+      "id": "q3",
+      "originalNumber": 3,
+      "question": "A payment API becomes unreachable, but there is no evidence of malicious activity. Which team normally leads the initial response?",
+      "options": [
+        "The application development team exclusively, without operations involvement.",
+        "The compliance team, because payment services handle regulated data.",
+        "The NOC.",
+        "The SOC, because every unavailable service is automatically a security incident."
+      ],
+      "correctAnswer": "The NOC.",
+      "explanation": "This is primarily an availability incident. The SOC may assist if investigation reveals an attack.",
+      "sourceReference": "questions.pdf#Q3"
+    },
+    {
+      "id": "q4",
+      "originalNumber": 4,
+      "question": "A SIEM correlates firewall, endpoint and application logs. What does it produce for analysts?",
+      "options": [
+        "A guaranteed confirmation that a security breach occurred.",
+        "A replacement for endpoint protection and firewall enforcement.",
+        "A complete incident-response report with remediation already performed.",
+        "Prioritized security alerts."
+      ],
+      "correctAnswer": "Prioritized security alerts.",
+      "explanation": "A SIEM aggregates and correlates events; an alert is a signal that may require triage, not automatic proof of a breach.",
+      "sourceReference": "questions.pdf#Q4"
+    },
+    {
+      "id": "q5",
+      "originalNumber": 5,
+      "question": "What is the difference between an alert and an incident?",
+      "options": [
+        "An alert is a notification of suspicious activity; an incident is a confirmed or managed event requiring response.",
+        "An alert is always malicious; an incident is always a false positive.",
+        "An alert is a network outage; an incident is a scheduled maintenance event.",
+        "An alert is a completed investigation; an incident is an unreviewed log entry."
+      ],
+      "correctAnswer": "An alert is a notification of suspicious activity; an incident is a confirmed or managed event requiring response.",
+      "explanation": "Analysts investigate alerts to decide whether they represent a real security incident.",
+      "sourceReference": "questions.pdf#Q5"
+    },
+    {
+      "id": "q6",
+      "originalNumber": 6,
+      "question": "What is the purpose of an incident ticket?",
+      "options": [
+        "To replace monitoring logs and preserve packet captures indefinitely.",
+        "To document ownership, evidence, actions, status and the incident lifecycle.",
+        "To automatically block all traffic associated with an alert.",
+        "To store only the final severity score without investigation history."
+      ],
+      "correctAnswer": "To document ownership, evidence, actions, status and the incident lifecycle.",
+      "explanation": "Tickets create an auditable record and support handoffs between analysts and teams.",
+      "sourceReference": "questions.pdf#Q6"
+    },
+    {
+      "id": "q7",
+      "originalNumber": 7,
+      "question": "What does SLA mean in SOC operations?",
+      "options": [
+        "System Level Authorization.",
+        "Service Latency Analysis.",
+        "Service Level Agreement.",
+        "Security Logging Assessment."
+      ],
+      "correctAnswer": "Service Level Agreement.",
+      "explanation": "It defines expected service or response targets, often based on incident severity.",
+      "sourceReference": "questions.pdf#Q7"
+    },
+    {
+      "id": "q8",
+      "originalNumber": 8,
+      "question": "What does MTTD measure?",
+      "options": [
+        "Mean Time To Deploy: average time required to release a security update.",
+        "Maximum Time To Disclose: the deadline for notifying affected customers.",
+        "Mean Time To Defend: average time from detection until containment.",
+        "Mean Time To Detect: average time from the start of an event or attack until it is detected."
+      ],
+      "correctAnswer": "Mean Time To Detect: average time from the start of an event or attack until it is detected.",
+      "explanation": "Lower MTTD generally means threats are discovered sooner.",
+      "sourceReference": "questions.pdf#Q8"
+    },
+    {
+      "id": "q9",
+      "originalNumber": 9,
+      "question": "What does MTTR measure in incident response?",
+      "options": [
+        "Mean Time To Respond or Recover, depending on the organization's definition.",
+        "Mean Time To Report, which measures time until an alert is first logged.",
+        "Maximum Time To Resolve, a fixed deadline that applies to every incident.",
+        "Mean Time To Review, which measures the interval between scheduled audits."
+      ],
+      "correctAnswer": "Mean Time To Respond or Recover, depending on the organization's definition.",
+      "explanation": "The course uses MTTR as a headline response metric. Always confirm the organization's precise definition.",
+      "sourceReference": "questions.pdf#Q9"
+    },
+    {
+      "id": "q10",
+      "originalNumber": 10,
+      "question": "Which analyst tier normally performs initial alert triage and gathers context?",
+      "options": [
+        "Incident commander only.",
+        "Tier 1.",
+        "Tier 3.",
+        "Tier 2."
+      ],
+      "correctAnswer": "Tier 1.",
+      "explanation": "Tier 1 validates alerts, collects basic evidence and closes benign alerts or escalates suspicious ones.",
+      "sourceReference": "questions.pdf#Q10"
+    },
+    {
+      "id": "q11",
+      "originalNumber": 11,
+      "question": "A Tier-1 analyst confirms suspicious activity requiring deeper investigation. What is the normal next step?",
+      "options": [
+        "Escalate directly to the network provider without documenting evidence.",
+        "Wait for the next scheduled report before taking further action.",
+        "Escalate to Tier 2 with a ticket and structured handoff notes.",
+        "Close the alert because Tier 1 has completed initial triage."
+      ],
+      "correctAnswer": "Escalate to Tier 2 with a ticket and structured handoff notes.",
+      "explanation": "Tier 2 investigates the incident in greater depth; complex response and threat hunting may reach Tier 3.",
+      "sourceReference": "questions.pdf#Q11"
+    },
+    {
+      "id": "q12",
+      "originalNumber": 12,
+      "question": "What are the three elements of the CIA triad?",
+      "options": [
+        "Authentication, Authorization and Accounting.",
+        "Confidentiality, Inspection and Auditing.",
+        "Control, Identification and Access.",
+        "Confidentiality, Integrity and Availability."
+      ],
+      "correctAnswer": "Confidentiality, Integrity and Availability.",
+      "explanation": "Confidentiality limits unauthorized disclosure; integrity protects accuracy; availability keeps systems usable.",
+      "sourceReference": "questions.pdf#Q12"
+    },
+    {
+      "id": "q13",
+      "originalNumber": 13,
+      "question": "Name four common attacker motivations.",
+      "options": [
+        "Financial gain, espionage, ideology and ego/reputation.",
+        "Availability disruption, patch management, compliance and capacity planning.",
+        "Reconnaissance, scanning, exploitation and persistence.",
+        "Confidentiality, integrity, availability and non-repudiation."
+      ],
+      "correctAnswer": "Financial gain, espionage, ideology and ego/reputation.",
+      "explanation": "Understanding motivation helps defenders assess likely targets and attacker behavior.",
+      "sourceReference": "questions.pdf#Q13"
+    },
+    {
+      "id": "q14",
+      "originalNumber": 14,
+      "question": "An attacker steals payment-card data to sell it. What is the most likely motivation?",
+      "options": [
+        "Ego or reputation without a financial objective.",
+        "Financial gain.",
+        "Espionage.",
+        "Ideology."
+      ],
+      "correctAnswer": "Financial gain.",
+      "explanation": "The intended outcome is monetization of stolen information.",
+      "sourceReference": "questions.pdf#Q14"
+    },
+    {
+      "id": "q15",
+      "originalNumber": 15,
+      "question": "What is a threat actor?",
+      "options": [
+        "A security alert generated by a SIEM correlation rule.",
+        "A defensive team responsible for monitoring network availability.",
+        "An individual or group that carries out or intends to carry out malicious activity.",
+        "A software vulnerability that can be exploited remotely."
+      ],
+      "correctAnswer": "An individual or group that carries out or intends to carry out malicious activity.",
+      "explanation": "Threat actor describes who is behind the activity, not a particular tool.",
+      "sourceReference": "questions.pdf#Q15"
+    },
+    {
+      "id": "q16",
+      "originalNumber": 16,
+      "question": "What is an APT?",
+      "options": [
+        "An Automated Protection Tool that blocks known malware signatures.",
+        "An Application Penetration Test performed against a web service.",
+        "An Advanced Packet Transfer protocol for high-throughput networks.",
+        "An Advanced Persistent Threat: a capable, well-resourced actor that maintains long-term, often stealthy access."
+      ],
+      "correctAnswer": "An Advanced Persistent Threat: a capable, well-resourced actor that maintains long-term, often stealthy access.",
+      "explanation": "The term emphasizes capability, persistence and sustained operations.",
+      "sourceReference": "questions.pdf#Q16"
+    },
+    {
+      "id": "q17",
+      "originalNumber": 17,
+      "question": "Which attacker category is generally associated with limited skill and use of tools created by others?",
+      "options": [
+        "A script kiddie.",
+        "An insider threat with legitimate privileged access.",
+        "A nation-state advanced persistent threat group.",
+        "A security researcher developing a novel exploit technique."
+      ],
+      "correctAnswer": "A script kiddie.",
+      "explanation": "This category typically relies on existing scripts or exploit tools rather than developing sophisticated methods.",
+      "sourceReference": "questions.pdf#Q17"
+    },
+    {
+      "id": "q18",
+      "originalNumber": 18,
+      "question": "What is the attack surface of an organization?",
+      "options": [
+        "The number of security analysts assigned to threat monitoring.",
+        "The total set of points where an attacker could try to enter, affect systems or extract data.",
+        "The physical area covered by an organization's wireless access points.",
+        "The set of alerts that have already been confirmed as incidents."
+      ],
+      "correctAnswer": "The total set of points where an attacker could try to enter, affect systems or extract data.",
+      "explanation": "It can include internet-facing services, remote access, applications, identities and people.",
+      "sourceReference": "questions.pdf#Q18"
+    },
+    {
+      "id": "q19",
+      "originalNumber": 19,
+      "question": "In MITRE ATT&CK, what is a tactic?",
+      "options": [
+        "A software product used to map vulnerabilities to CVEs.",
+        "A defensive control that blocks an adversary's network connection.",
+        "The adversary's goal or 'why' for an action, such as Initial Access or Exfiltration.",
+        "A specific command or procedure used to execute an attack."
+      ],
+      "correctAnswer": "The adversary's goal or 'why' for an action, such as Initial Access or Exfiltration.",
+      "explanation": "Tactics describe objectives; techniques describe the methods used to achieve them.",
+      "sourceReference": "questions.pdf#Q19"
+    },
+    {
+      "id": "q20",
+      "originalNumber": 20,
+      "question": "In MITRE ATT&CK, what is a technique?",
+      "options": [
+        "The adversary's high-level strategic objective or 'why'.",
+        "A severity score assigned to a confirmed incident.",
+        "A defensive mitigation mapped to a firewall rule.",
+        "A specific method used to achieve a tactic, such as phishing."
+      ],
+      "correctAnswer": "A specific method used to achieve a tactic, such as phishing.",
+      "explanation": "A technique gives defenders a more concrete description of observed behavior.",
+      "sourceReference": "questions.pdf#Q20"
+    },
+    {
+      "id": "q21",
+      "originalNumber": 21,
+      "question": "A phishing email carries a malicious attachment to gain an initial foothold. Which ATT&CK concept describes phishing?",
+      "options": [
+        "A technique (and a spearphishing attachment can be a sub-technique).",
+        "A tactic, because phishing describes the adversary's overall objective.",
+        "A mitigation, because the email is intended to prevent unauthorized access.",
+        "A platform, because phishing is a type of operating system."
+      ],
+      "correctAnswer": "A technique (and a spearphishing attachment can be a sub-technique).",
+      "explanation": "Initial Access is the goal category; phishing is a method used to pursue it.",
+      "sourceReference": "questions.pdf#Q21"
+    },
+    {
+      "id": "q22",
+      "originalNumber": 22,
+      "question": "What is the first broad stage of the Cyber Kill Chain?",
+      "options": [
+        "Installation.",
+        "Reconnaissance.",
+        "Weaponization.",
+        "Delivery."
+      ],
+      "correctAnswer": "Reconnaissance.",
+      "explanation": "The attacker researches the target and gathers information before attempting intrusion.",
+      "sourceReference": "questions.pdf#Q22"
+    },
+    {
+      "id": "q23",
+      "originalNumber": 23,
+      "question": "An attacker researches an organization's employees and public-facing systems. Which Kill Chain stage is this?",
+      "options": [
+        "Exploitation.",
+        "Actions on objectives.",
+        "Reconnaissance.",
+        "Command and control."
+      ],
+      "correctAnswer": "Reconnaissance.",
+      "explanation": "The activity is target research and preparation.",
+      "sourceReference": "questions.pdf#Q23"
+    },
+    {
+      "id": "q24",
+      "originalNumber": 24,
+      "question": "Malware establishes persistence and communicates with attacker-controlled infrastructure. Which Kill Chain stage does this represent?",
+      "options": [
+        "Reconnaissance and weaponization.",
+        "Delivery and exploitation only.",
+        "Actions on objectives and data exfiltration.",
+        "Installation and command-and-control."
+      ],
+      "correctAnswer": "Installation and command-and-control.",
+      "explanation": "The attacker maintains a foothold and creates a communication channel for later actions.",
+      "sourceReference": "questions.pdf#Q24"
+    },
+    {
+      "id": "q25",
+      "originalNumber": 25,
+      "question": "Why should defenders try to disrupt an intrusion at the earliest possible stage?",
+      "options": [
+        "Stopping early can prevent later exploitation, persistence, lateral movement and data theft.",
+        "Early disruption guarantees that the attacker cannot target the organization again.",
+        "Later stages are harmless once reconnaissance has completed.",
+        "Early disruption removes the need to preserve evidence or investigate."
+      ],
+      "correctAnswer": "Stopping early can prevent later exploitation, persistence, lateral movement and data theft.",
+      "explanation": "The course analyst checklist prioritizes the earliest kill-chain stage that can be disrupted.",
+      "sourceReference": "questions.pdf#Q25"
+    },
+    {
+      "id": "q26",
+      "originalNumber": 26,
+      "question": "How many layers are in the OSI model?",
+      "options": [
+        "Six.",
+        "Seven.",
+        "Four.",
+        "Five."
+      ],
+      "correctAnswer": "Seven.",
+      "explanation": "From Layer 7 to Layer 1: Application, Presentation, Session, Transport, Network, Data Link and Physical.",
+      "sourceReference": "questions.pdf#Q26"
+    },
+    {
+      "id": "q27",
+      "originalNumber": 27,
+      "question": "Which OSI layer provides logical addressing and routing?",
+      "options": [
+        "Layer 4 – Transport.",
+        "Layer 7 – Application.",
+        "Layer 3 – Network.",
+        "Layer 2 – Data Link."
+      ],
+      "correctAnswer": "Layer 3 – Network.",
+      "explanation": "IP addressing and routing operate at the network layer.",
+      "sourceReference": "questions.pdf#Q27"
+    },
+    {
+      "id": "q28",
+      "originalNumber": 28,
+      "question": "Which OSI layer uses port numbers for end-to-end delivery?",
+      "options": [
+        "Layer 3 – Network.",
+        "Layer 2 – Data Link.",
+        "Layer 5 – Session.",
+        "Layer 4 – Transport."
+      ],
+      "correctAnswer": "Layer 4 – Transport.",
+      "explanation": "TCP and UDP use port numbers to direct data to applications.",
+      "sourceReference": "questions.pdf#Q28"
+    },
+    {
+      "id": "q29",
+      "originalNumber": 29,
+      "question": "What is the PDU at the Data Link layer?",
+      "options": [
+        "Frame.",
+        "Packet.",
+        "Segment.",
+        "Bit."
+      ],
+      "correctAnswer": "Frame.",
+      "explanation": "The Layer-2 PDU carries link-layer addressing such as MAC addresses.",
+      "sourceReference": "questions.pdf#Q29"
+    },
+    {
+      "id": "q30",
+      "originalNumber": 30,
+      "question": "What is the PDU at the Network layer?",
+      "options": [
+        "Datagram only at Layer 2.",
+        "Packet.",
+        "Frame.",
+        "Segment."
+      ],
+      "correctAnswer": "Packet.",
+      "explanation": "The network-layer packet carries logical IP addressing.",
+      "sourceReference": "questions.pdf#Q30"
+    },
+    {
+      "id": "q31",
+      "originalNumber": 31,
+      "question": "What are the transport-layer PDUs for TCP and UDP?",
+      "options": [
+        "TCP datagram and UDP segment.",
+        "TCP bitstream and UDP frame.",
+        "TCP segment and UDP datagram.",
+        "TCP frame and UDP packet."
+      ],
+      "correctAnswer": "TCP segment and UDP datagram.",
+      "explanation": "The course distinguishes a TCP segment from a UDP datagram.",
+      "sourceReference": "questions.pdf#Q31"
+    },
+    {
+      "id": "q32",
+      "originalNumber": 32,
+      "question": "What is the PDU at the Physical layer?",
+      "options": [
+        "Frames.",
+        "Packets.",
+        "Segments.",
+        "Bits."
+      ],
+      "correctAnswer": "Bits.",
+      "explanation": "The physical layer transmits raw bits over copper, fiber or radio.",
+      "sourceReference": "questions.pdf#Q32"
+    },
+    {
+      "id": "q33",
+      "originalNumber": 33,
+      "question": "Which OSI layer is responsible for MAC addressing and switching?",
+      "options": [
+        "Layer 2 – Data Link.",
+        "Layer 1 – Physical.",
+        "Layer 3 – Network.",
+        "Layer 4 – Transport."
+      ],
+      "correctAnswer": "Layer 2 – Data Link.",
+      "explanation": "Ethernet frames and MAC addresses are central to Layer 2.",
+      "sourceReference": "questions.pdf#Q33"
+    },
+    {
+      "id": "q34",
+      "originalNumber": 34,
+      "question": "Which OSI layer handles encryption, encoding and compression in the conceptual model?",
+      "options": [
+        "Layer 4 – Transport.",
+        "Layer 6 – Presentation.",
+        "Layer 5 – Session.",
+        "Layer 7 – Application."
+      ],
+      "correctAnswer": "Layer 6 – Presentation.",
+      "explanation": "The presentation layer describes data representation and transformations.",
+      "sourceReference": "questions.pdf#Q34"
+    },
+    {
+      "id": "q35",
+      "originalNumber": 35,
+      "question": "Which OSI layer manages opening, maintaining and closing communication sessions?",
+      "options": [
+        "Layer 6 – Presentation.",
+        "Layer 3 – Network.",
+        "Layer 5 – Session.",
+        "Layer 4 – Transport."
+      ],
+      "correctAnswer": "Layer 5 – Session.",
+      "explanation": "It represents session control between communicating applications.",
+      "sourceReference": "questions.pdf#Q35"
+    },
+    {
+      "id": "q36",
+      "originalNumber": 36,
+      "question": "What is encapsulation?",
+      "options": [
+        "Removing all protocol headers as data moves down the stack.",
+        "Encrypting application payloads before they enter the network.",
+        "Converting IP addresses into MAC addresses using ARP.",
+        "Wrapping data with protocol headers as it moves down the network stack."
+      ],
+      "correctAnswer": "Wrapping data with protocol headers as it moves down the network stack.",
+      "explanation": "Transport adds transport information, Network adds IP information, and Data Link adds frame information.",
+      "sourceReference": "questions.pdf#Q36"
+    },
+    {
+      "id": "q37",
+      "originalNumber": 37,
+      "question": "As data travels down the stack, which header is added to create an IP packet?",
+      "options": [
+        "The IP header at Layer 3.",
+        "The Ethernet header at Layer 2.",
+        "The TCP header at Layer 4.",
+        "The application header at Layer 7."
+      ],
+      "correctAnswer": "The IP header at Layer 3.",
+      "explanation": "The transport segment is encapsulated inside an IP packet.",
+      "sourceReference": "questions.pdf#Q37"
+    },
+    {
+      "id": "q38",
+      "originalNumber": 38,
+      "question": "Which TCP/IP layer broadly combines OSI Layers 5–7?",
+      "options": [
+        "The Network Access layer.",
+        "The Application layer.",
+        "The Transport layer.",
+        "The Internet layer."
+      ],
+      "correctAnswer": "The Application layer.",
+      "explanation": "The four-layer TCP/IP model groups application, presentation and session functions together.",
+      "sourceReference": "questions.pdf#Q38"
+    },
+    {
+      "id": "q39",
+      "originalNumber": 39,
+      "question": "At which OSI layer does a WAF primarily operate?",
+      "options": [
+        "Layer 4 – Transport.",
+        "Layer 2 – Data Link.",
+        "Layer 7 – Application.",
+        "Layer 3 – Network."
+      ],
+      "correctAnswer": "Layer 7 – Application.",
+      "explanation": "A Web Application Firewall understands HTTP and application requests.",
+      "sourceReference": "questions.pdf#Q39"
+    },
+    {
+      "id": "q40",
+      "originalNumber": 40,
+      "question": "A classic firewall filters traffic using source/destination IP addresses and ports. Which layers are most relevant?",
+      "options": [
+        "Layers 1 and 2.",
+        "Layers 5 and 6.",
+        "Layers 6 and 7 only.",
+        "Layers 3 and 4."
+      ],
+      "correctAnswer": "Layers 3 and 4.",
+      "explanation": "Layer 3 provides IP addresses; Layer 4 provides TCP/UDP ports. An IPS can inspect traffic inline for malicious patterns.",
+      "sourceReference": "questions.pdf#Q40"
+    },
+    {
+      "id": "q41",
+      "originalNumber": 41,
+      "question": "How many bits are in an IPv4 address?",
+      "options": [
+        "32 bits.",
+        "16 bits.",
+        "64 bits.",
+        "128 bits."
+      ],
+      "correctAnswer": "32 bits.",
+      "explanation": "IPv4 is commonly written as four decimal octets.",
+      "sourceReference": "questions.pdf#Q41"
+    },
+    {
+      "id": "q42",
+      "originalNumber": 42,
+      "question": "How many bits are in an IPv6 address?",
+      "options": [
+        "64 bits.",
+        "128 bits.",
+        "32 bits.",
+        "48 bits."
+      ],
+      "correctAnswer": "128 bits.",
+      "explanation": "IPv6 provides a much larger address space than IPv4.",
+      "sourceReference": "questions.pdf#Q42"
+    },
+    {
+      "id": "q43",
+      "originalNumber": 43,
+      "question": "Which three IPv4 blocks are reserved for private use by RFC 1918?",
+      "options": [
+        "10.0.0.0/8, 172.16.0.0/16 and 192.168.0.0/24.",
+        "10.0.0.0/8, 172.16.0.0/12 and 169.254.0.0/16.",
+        "10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16.",
+        "10.0.0.0/8, 172.0.0.0/8 and 192.168.0.0/16."
+      ],
+      "correctAnswer": "10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16.",
+      "explanation": "Addresses in these ranges are intended for private internets and are commonly translated at the network edge.",
+      "sourceReference": "questions.pdf#Q43"
+    },
+    {
+      "id": "q44",
+      "originalNumber": 44,
+      "question": "Is 172.32.5.10 an RFC 1918 private address?",
+      "options": [
+        "Yes. Every address beginning with 172 is private.",
+        "Yes. The entire 172.0.0.0/8 block is reserved by RFC 1918.",
+        "No. It is outside the 172.0.0.0/8 private range, which ends at 172.255.255.255.",
+        "No. It is outside 172.16.0.0/12."
+      ],
+      "correctAnswer": "No. It is outside 172.16.0.0/12.",
+      "explanation": "The private 172 range is 172.16.0.0 through 172.31.255.255.",
+      "sourceReference": "questions.pdf#Q44"
+    },
+    {
+      "id": "q45",
+      "originalNumber": 45,
+      "question": "How many usable host addresses are in a conventional /26 subnet?",
+      "options": [
+        "62.",
+        "30.",
+        "64.",
+        "126."
+      ],
+      "correctAnswer": "62.",
+      "explanation": "A /26 leaves 6 host bits: 2^6 − 2 = 62.",
+      "sourceReference": "questions.pdf#Q45"
+    },
+    {
+      "id": "q46",
+      "originalNumber": 46,
+      "question": "How many usable host addresses are in a /23 subnet?",
+      "options": [
+        "1022.",
+        "510.",
+        "254.",
+        "512."
+      ],
+      "correctAnswer": "510.",
+      "explanation": "A /23 leaves 9 host bits: 2^9 − 2 = 510.",
+      "sourceReference": "questions.pdf#Q46"
+    },
+    {
+      "id": "q47",
+      "originalNumber": 47,
+      "question": "What is the formula for usable IPv4 hosts in a conventional subnet?",
+      "options": [
+        "2^(host bits) − 1.",
+        "2^(host bits) + 2.",
+        "2^(host bits) − 2.",
+        "2^(network bits) − 2."
+      ],
+      "correctAnswer": "2^(host bits) − 2.",
+      "explanation": "The network and broadcast addresses are excluded from normal host assignment.",
+      "sourceReference": "questions.pdf#Q47"
+    },
+    {
+      "id": "q48",
+      "originalNumber": 48,
+      "question": "What is the block size of a /28 subnet?",
+      "options": [
+        "8 addresses.",
+        "14 addresses.",
+        "32 addresses.",
+        "16 addresses."
+      ],
+      "correctAnswer": "16 addresses.",
+      "explanation": "A /28 has mask 255.255.255.240; 256 − 240 = 16.",
+      "sourceReference": "questions.pdf#Q48"
+    },
+    {
+      "id": "q49",
+      "originalNumber": 49,
+      "question": "What is the subnet mask for /26?",
+      "options": [
+        "255.255.255.192.",
+        "255.255.255.128.",
+        "255.255.255.224.",
+        "255.255.255.240."
+      ],
+      "correctAnswer": "255.255.255.192.",
+      "explanation": "The final octet has two network bits, represented by 192.",
+      "sourceReference": "questions.pdf#Q49"
+    },
+    {
+      "id": "q50",
+      "originalNumber": 50,
+      "question": "What is the subnet mask for /27?",
+      "options": [
+        "255.255.255.248.",
+        "255.255.255.224.",
+        "255.255.255.192.",
+        "255.255.255.240."
+      ],
+      "correctAnswer": "255.255.255.224.",
+      "explanation": "A /27 leaves five host bits in the final octet.",
+      "sourceReference": "questions.pdf#Q50"
+    },
+    {
+      "id": "q51",
+      "originalNumber": 51,
+      "question": "For 192.168.1.0/24, what is the broadcast address?",
+      "options": [
+        "192.168.1.254.",
+        "192.168.0.255.",
+        "192.168.1.255.",
+        "192.168.1.0."
+      ],
+      "correctAnswer": "192.168.1.255.",
+      "explanation": "The /24 range spans 192.168.1.0–192.168.1.255; the last address is broadcast.",
+      "sourceReference": "questions.pdf#Q51"
+    },
+    {
+      "id": "q52",
+      "originalNumber": 52,
+      "question": "For 192.168.1.0/24, what is the usable host range?",
+      "options": [
+        "192.168.1.0–192.168.1.254.",
+        "192.168.1.1–192.168.1.255.",
+        "192.168.1.0–192.168.1.255.",
+        "192.168.1.1–192.168.1.254."
+      ],
+      "correctAnswer": "192.168.1.1–192.168.1.254.",
+      "explanation": "The first address is the network address and the last is broadcast.",
+      "sourceReference": "questions.pdf#Q52"
+    },
+    {
+      "id": "q53",
+      "originalNumber": 53,
+      "question": "For 10.10.0.0/23, what is the broadcast address?",
+      "options": [
+        "10.10.1.255.",
+        "10.10.0.255.",
+        "10.10.1.254.",
+        "10.10.2.255."
+      ],
+      "correctAnswer": "10.10.1.255.",
+      "explanation": "A /23 spans two adjacent /24 blocks: 10.10.0.0 through 10.10.1.255.",
+      "sourceReference": "questions.pdf#Q53"
+    },
+    {
+      "id": "q54",
+      "originalNumber": 54,
+      "question": "For 10.10.0.0/23, what is the first usable host?",
+      "options": [
+        "10.10.1.1.",
+        "10.10.0.1.",
+        "10.10.0.0.",
+        "10.10.0.2."
+      ],
+      "correctAnswer": "10.10.0.1.",
+      "explanation": "The first address after the network address is the first usable host.",
+      "sourceReference": "questions.pdf#Q54"
+    },
+    {
+      "id": "q55",
+      "originalNumber": 55,
+      "question": "For 10.10.0.0/23, what is the last usable host?",
+      "options": [
+        "10.10.0.254.",
+        "10.10.1.253.",
+        "10.10.1.254.",
+        "10.10.1.255."
+      ],
+      "correctAnswer": "10.10.1.254.",
+      "explanation": "The address immediately before the broadcast address is the last usable host.",
+      "sourceReference": "questions.pdf#Q55"
+    },
+    {
+      "id": "q56",
+      "originalNumber": 56,
+      "question": "What is the main purpose of ARP?",
+      "options": [
+        "To map a MAC address to an IPv6 address across routed networks.",
+        "To resolve a hostname into an IPv4 address.",
+        "To discover the default gateway's public IP address.",
+        "To map an IPv4 address to a MAC address on the local network segment."
+      ],
+      "correctAnswer": "To map an IPv4 address to a MAC address on the local network segment.",
+      "explanation": "A host needs a Layer-2 destination address to deliver an Ethernet frame locally.",
+      "sourceReference": "questions.pdf#Q56"
+    },
+    {
+      "id": "q57",
+      "originalNumber": 57,
+      "question": "A host sends traffic to a remote subnet. Whose MAC address is used in the outgoing Ethernet frame?",
+      "options": [
+        "The default gateway's MAC address.",
+        "The remote destination host's MAC address.",
+        "The DNS server's MAC address.",
+        "The source host's own MAC address as the frame destination."
+      ],
+      "correctAnswer": "The default gateway's MAC address.",
+      "explanation": "The IP packet is addressed to the remote host, but the local frame goes to the next hop.",
+      "sourceReference": "questions.pdf#Q57"
+    },
+    {
+      "id": "q58",
+      "originalNumber": 58,
+      "question": "Which command displays IPv4 interface addresses on Linux?",
+      "options": [
+        "`ss -4 addr show`.",
+        "`ip -4 addr show`.",
+        "`ip route show`.",
+        "`ip neigh show`."
+      ],
+      "correctAnswer": "`ip -4 addr show`.",
+      "explanation": "It displays assigned IPv4 addresses and interface details; `dynamic` and lease lifetime fields can indicate DHCP assignment.",
+      "sourceReference": "questions.pdf#Q58"
+    },
+    {
+      "id": "q59",
+      "originalNumber": 59,
+      "question": "Which Linux command displays the routing table and default gateway?",
+      "options": [
+        "`ip neigh show`.",
+        "`ss -tulnp`.",
+        "`ip route show`.",
+        "`ip -4 addr show`."
+      ],
+      "correctAnswer": "`ip route show`.",
+      "explanation": "Look for the `default via` route to identify the gateway used for remote destinations.",
+      "sourceReference": "questions.pdf#Q59"
+    },
+    {
+      "id": "q60",
+      "originalNumber": 60,
+      "question": "Which Linux command displays learned IP-to-MAC neighbor mappings?",
+      "options": [
+        "`ip route show`.",
+        "`ip link show`.",
+        "`ip -4 addr show`.",
+        "`ip neigh show`."
+      ],
+      "correctAnswer": "`ip neigh show`.",
+      "explanation": "The neighbor table shows addresses, link-layer mappings and states such as REACHABLE or STALE.",
+      "sourceReference": "questions.pdf#Q60"
+    },
+    {
+      "id": "q61",
+      "originalNumber": 61,
+      "question": "Which Linux command lists sockets, listening ports and connection states?",
+      "options": [
+        "`ss` (older alternative: `netstat`).",
+        "`ip neigh` (older alternative: `arp`).",
+        "`dig` (older alternative: `host`).",
+        "`traceroute` (older alternative: `tracepath`)."
+      ],
+      "correctAnswer": "`ss` (older alternative: `netstat`).",
+      "explanation": "Useful examples include `ss -tulnp` for listening TCP/UDP sockets and `ss -tn` for TCP connections.",
+      "sourceReference": "questions.pdf#Q61"
+    },
+    {
+      "id": "q62",
+      "originalNumber": 62,
+      "question": "Why should Telnet on TCP port 23 be replaced with SSH on TCP port 22?",
+      "options": [
+        "SSH uses a lower port number, which makes it inherently harder to scan.",
+        "Telnet sends data, including credentials, in clear text; SSH encrypts the remote session.",
+        "Telnet uses UDP while SSH uses TCP, making SSH more reliable.",
+        "Telnet cannot authenticate users, while SSH only supports password authentication."
+      ],
+      "correctAnswer": "Telnet sends data, including credentials, in clear text; SSH encrypts the remote session.",
+      "explanation": "Encryption protects administrative credentials and session contents in transit.",
+      "sourceReference": "questions.pdf#Q62"
+    },
+    {
+      "id": "q63",
+      "originalNumber": 63,
+      "question": "Which port is commonly used by DNS?",
+      "options": [
+        "Port 67, using TCP only.",
+        "Port 443, using TCP only.",
+        "Port 53, using UDP and TCP.",
+        "Port 25, using TCP and UDP."
+      ],
+      "correctAnswer": "Port 53, using UDP and TCP.",
+      "explanation": "DNS commonly uses UDP for queries, while TCP is also used for cases such as zone transfers and larger responses.",
+      "sourceReference": "questions.pdf#Q63"
+    },
+    {
+      "id": "q64",
+      "originalNumber": 64,
+      "question": "Which TCP flag requests a connection to begin?",
+      "options": [
+        "ACK.",
+        "FIN.",
+        "RST.",
+        "SYN."
+      ],
+      "correctAnswer": "SYN.",
+      "explanation": "The client sends SYN as the first step of the TCP three-way handshake.",
+      "sourceReference": "questions.pdf#Q64"
+    },
+    {
+      "id": "q65",
+      "originalNumber": 65,
+      "question": "Which sequence establishes a TCP connection?",
+      "options": [
+        "SYN → SYN-ACK → ACK.",
+        "SYN → ACK → FIN.",
+        "ACK → SYN-ACK → SYN.",
+        "SYN → FIN → ACK."
+      ],
+      "correctAnswer": "SYN → SYN-ACK → ACK.",
+      "explanation": "The client requests a connection, the server acknowledges and responds, and the client completes the handshake.",
+      "sourceReference": "questions.pdf#Q65"
+    },
+    {
+      "id": "q66",
+      "originalNumber": 66,
+      "question": "Which TCP flag is used to reset or abort a connection?",
+      "options": [
+        "PSH.",
+        "RST.",
+        "FIN.",
+        "SYN."
+      ],
+      "correctAnswer": "RST.",
+      "explanation": "A reset indicates that a connection should be terminated or is not accepted.",
+      "sourceReference": "questions.pdf#Q66"
+    },
+    {
+      "id": "q67",
+      "originalNumber": 67,
+      "question": "Which TCP flag is normally used for an orderly connection close?",
+      "options": [
+        "SYN.",
+        "URG.",
+        "FIN.",
+        "RST."
+      ],
+      "correctAnswer": "FIN.",
+      "explanation": "FIN indicates that a sender has finished sending data; teardown is acknowledged by the other side.",
+      "sourceReference": "questions.pdf#Q67"
+    },
+    {
+      "id": "q68",
+      "originalNumber": 68,
+      "question": "What does the LISTEN socket state mean?",
+      "options": [
+        "A client has completed the TCP handshake with a remote server.",
+        "A connection has been closed and is waiting for delayed packets to expire.",
+        "A socket has received a reset and is rejecting all future packets.",
+        "A server socket is waiting for incoming connection requests."
+      ],
+      "correctAnswer": "A server socket is waiting for incoming connection requests.",
+      "explanation": "It is not the same as an established client-server session.",
+      "sourceReference": "questions.pdf#Q68"
+    },
+    {
+      "id": "q69",
+      "originalNumber": 69,
+      "question": "What does ESTABLISHED mean in TCP?",
+      "options": [
+        "The TCP connection has been successfully established and can carry data.",
+        "A server socket is waiting for a new connection request.",
+        "The connection is in the process of closing after sending FIN.",
+        "The local host has reserved a port but has not sent any packets."
+      ],
+      "correctAnswer": "The TCP connection has been successfully established and can carry data.",
+      "explanation": "Both endpoints have completed the handshake.",
+      "sourceReference": "questions.pdf#Q69"
+    },
+    {
+      "id": "q70",
+      "originalNumber": 70,
+      "question": "What is TIME_WAIT?",
+      "options": [
+        "A state used only when an application is listening on a UDP port.",
+        "A TCP state that keeps a recently closed connection around temporarily.",
+        "A state in which a server waits indefinitely for its first SYN packet.",
+        "A state indicating that the TCP three-way handshake is incomplete."
+      ],
+      "correctAnswer": "A TCP state that keeps a recently closed connection around temporarily.",
+      "explanation": "It helps handle delayed packets and ensures the final close exchange is safely completed.",
+      "sourceReference": "questions.pdf#Q70"
+    },
+    {
+      "id": "q71",
+      "originalNumber": 71,
+      "question": "What source port does a client normally use when connecting to HTTPS on TCP 443?",
+      "options": [
+        "TCP 80 as the source port because HTTPS uses port 443 only on servers.",
+        "A fixed source port 22 assigned to all HTTPS clients.",
+        "A dynamically selected ephemeral (high) source port.",
+        "TCP 443 as both source and destination port in every connection."
+      ],
+      "correctAnswer": "A dynamically selected ephemeral (high) source port.",
+      "explanation": "The server listens on destination port 443; the client OS selects a temporary source port.",
+      "sourceReference": "questions.pdf#Q71"
+    },
+    {
+      "id": "q72",
+      "originalNumber": 72,
+      "question": "A local Python HTTP server listens on 127.0.0.1:8080. A local client connects. Why can `ss` show two ESTAB rows?",
+      "options": [
+        "The server automatically creates two separate TCP connections for every HTTP request.",
+        "One row represents TCP and the other represents UDP for the same socket.",
+        "The kernel duplicates the connection because loopback traffic is routed through a physical interface.",
+        "One row represents the client endpoint and the other the server endpoint."
+      ],
+      "correctAnswer": "One row represents the client endpoint and the other the server endpoint.",
+      "explanation": "Both ends of the TCP connection exist on the same host, each with its own local and peer socket addresses.",
+      "sourceReference": "questions.pdf#Q72"
+    },
+    {
+      "id": "q73",
+      "originalNumber": 73,
+      "question": "What does DHCP DORA stand for?",
+      "options": [
+        "Discover, Offer, Request, Acknowledge.",
+        "Detect, Obtain, Renew, Assign.",
+        "Discover, Observe, Resolve, Authenticate.",
+        "Request, Offer, Discover, Acknowledge."
+      ],
+      "correctAnswer": "Discover, Offer, Request, Acknowledge.",
+      "explanation": "It is the four-step exchange used to assign a DHCP address.",
+      "sourceReference": "questions.pdf#Q73"
+    },
+    {
+      "id": "q74",
+      "originalNumber": 74,
+      "question": "Which DNS record type identifies mail exchangers for a domain?",
+      "options": [
+        "CNAME record.",
+        "MX.",
+        "A record.",
+        "AAAA record."
+      ],
+      "correctAnswer": "MX.",
+      "explanation": "MX records specify mail-routing destinations.",
+      "sourceReference": "questions.pdf#Q74"
+    },
+    {
+      "id": "q75",
+      "originalNumber": 75,
+      "question": "Which DNS record type commonly maps a hostname to an IPv4 address?",
+      "options": [
+        "MX record.",
+        "PTR record.",
+        "A record.",
+        "AAAA record."
+      ],
+      "correctAnswer": "A record.",
+      "explanation": "An AAAA record is used for IPv6 addresses.",
+      "sourceReference": "questions.pdf#Q75"
+    },
+    {
+      "id": "q76",
+      "originalNumber": 76,
+      "question": "Which port is the standard destination port for HTTP?",
+      "options": [
+        "TCP 22.",
+        "TCP 53.",
+        "TCP 443.",
+        "TCP 80."
+      ],
+      "correctAnswer": "TCP 80.",
+      "explanation": "HTTPS normally uses TCP 443.",
+      "sourceReference": "questions.pdf#Q76"
+    },
+    {
+      "id": "q77",
+      "originalNumber": 77,
+      "question": "Which port is commonly used by Remote Desktop Protocol (RDP)?",
+      "options": [
+        "TCP 3389.",
+        "TCP 3306.",
+        "TCP 5900.",
+        "TCP 8443."
+      ],
+      "correctAnswer": "TCP 3389.",
+      "explanation": "RDP provides remote desktop access and should be restricted to trusted networks or secure access paths.",
+      "sourceReference": "questions.pdf#Q77"
+    },
+    {
+      "id": "q78",
+      "originalNumber": 78,
+      "question": "Which port is commonly used by SSH?",
+      "options": [
+        "TCP 3389.",
+        "TCP 22.",
+        "TCP 21.",
+        "TCP 23."
+      ],
+      "correctAnswer": "TCP 22.",
+      "explanation": "SSH provides encrypted remote administration and secure tunneling.",
+      "sourceReference": "questions.pdf#Q78"
+    },
+    {
+      "id": "q79",
+      "originalNumber": 79,
+      "question": "A server receives many SYNs but few or no final ACKs, leaving many half-open connections. What attack may be occurring?",
+      "options": [
+        "A TCP session-hijacking attack using forged established-session packets.",
+        "An ARP-poisoning attack that changes local IP-to-MAC mappings.",
+        "A SYN-flood denial-of-service attack.",
+        "A DNS amplification attack targeting recursive resolvers."
+      ],
+      "correctAnswer": "A SYN-flood denial-of-service attack.",
+      "explanation": "The attacker attempts to exhaust resources associated with pending TCP handshakes.",
+      "sourceReference": "questions.pdf#Q79"
+    },
+    {
+      "id": "q80",
+      "originalNumber": 80,
+      "question": "What does `dig example.com MX +short` retrieve?",
+      "options": [
+        "The domain's IPv4 A records with full DNS response details.",
+        "The domain's authoritative name servers in verbose form.",
+        "The domain's reverse DNS PTR records in concise form.",
+        "The domain's MX records in concise form."
+      ],
+      "correctAnswer": "The domain's MX records in concise form.",
+      "explanation": "The command queries DNS for mail-routing records; only test domains or systems you are authorized to assess.",
+      "sourceReference": "questions.pdf#Q80"
+    },
+    {
+      "id": "q81",
+      "originalNumber": 81,
+      "question": "What is the main job of a Layer-2 switch?",
+      "options": [
+        "To forward Ethernet frames within a network using MAC addresses.",
+        "To route IP packets between different networks using routing tables.",
+        "To translate private IP addresses into public IP addresses.",
+        "To inspect HTTP requests and block application-layer attacks."
+      ],
+      "correctAnswer": "To forward Ethernet frames within a network using MAC addresses.",
+      "explanation": "A switch learns MAC addresses and forwards frames toward the appropriate port.",
+      "sourceReference": "questions.pdf#Q81"
+    },
+    {
+      "id": "q82",
+      "originalNumber": 82,
+      "question": "What is the main job of a router?",
+      "options": [
+        "To translate domain names into IP addresses using DNS records.",
+        "To forward IP packets between different networks.",
+        "To forward Ethernet frames only within one broadcast domain using MAC addresses.",
+        "To assign IP addresses automatically using DHCP leases."
+      ],
+      "correctAnswer": "To forward IP packets between different networks.",
+      "explanation": "Routers make Layer-3 forwarding decisions using destination IP addresses and routing information.",
+      "sourceReference": "questions.pdf#Q82"
+    },
+    {
+      "id": "q83",
+      "originalNumber": 83,
+      "question": "What is a VLAN?",
+      "options": [
+        "A physical cable type used to connect switches over long distances.",
+        "A routing protocol that selects the shortest path between networks.",
+        "A logical Layer-2 network segment created on switching infrastructure.",
+        "A Layer-3 tunnel that encrypts traffic between remote sites."
+      ],
+      "correctAnswer": "A logical Layer-2 network segment created on switching infrastructure.",
+      "explanation": "VLANs separate broadcast domains without requiring separate physical switch hardware.",
+      "sourceReference": "questions.pdf#Q83"
+    },
+    {
+      "id": "q84",
+      "originalNumber": 84,
+      "question": "What is NAT commonly used for at an internet edge?",
+      "options": [
+        "To translate domain names into private IP addresses for internal clients.",
+        "To encrypt packets between private networks and the public internet.",
+        "To divide a broadcast domain into multiple logical Layer-2 segments.",
+        "To translate private internal IP addresses to public addresses (and often track return traffic)."
+      ],
+      "correctAnswer": "To translate private internal IP addresses to public addresses (and often track return traffic).",
+      "explanation": "NAT allows private address space to communicate through an external address.",
+      "sourceReference": "questions.pdf#Q84"
+    },
+    {
+      "id": "q85",
+      "originalNumber": 85,
+      "question": "What is the purpose of a DMZ?",
+      "options": [
+        "To place public-facing services in a separate, semi-trusted network zone.",
+        "To store offline backups isolated from all network connectivity.",
+        "To provide a dedicated management network for employee workstations only.",
+        "To combine internal and public services into one unrestricted subnet."
+      ],
+      "correctAnswer": "To place public-facing services in a separate, semi-trusted network zone.",
+      "explanation": "A DMZ limits direct exposure of the internal network if a public service is compromised.",
+      "sourceReference": "questions.pdf#Q85"
+    },
+    {
+      "id": "q86",
+      "originalNumber": 86,
+      "question": "What does a network firewall do?",
+      "options": [
+        "Resolves hostnames and caches DNS responses for local users.",
+        "Allows or blocks traffic according to security rules.",
+        "Encrypts all application data end-to-end without inspecting traffic.",
+        "Assigns IP addresses and default gateways to network clients."
+      ],
+      "correctAnswer": "Allows or blocks traffic according to security rules.",
+      "explanation": "Rules commonly consider source/destination addresses, ports and protocols.",
+      "sourceReference": "questions.pdf#Q86"
+    },
+    {
+      "id": "q87",
+      "originalNumber": 87,
+      "question": "What is the difference between an IDS and an IPS?",
+      "options": [
+        "An IDS assigns IP addresses; an IPS forwards packets between subnets.",
+        "An IDS protects web applications only; an IPS protects wireless networks only.",
+        "An IDS detects and alerts; an IPS can block malicious traffic inline.",
+        "An IDS blocks traffic inline; an IPS only records alerts for later review."
+      ],
+      "correctAnswer": "An IDS detects and alerts; an IPS can block malicious traffic inline.",
+      "explanation": "An IDS is primarily monitoring; an IPS is positioned to take preventive action.",
+      "sourceReference": "questions.pdf#Q87"
+    },
+    {
+      "id": "q88",
+      "originalNumber": 88,
+      "question": "What is the role of a WAF?",
+      "options": [
+        "To route packets between IP subnets based on destination addresses.",
+        "To encrypt wireless traffic between access points and clients.",
+        "To inspect Ethernet MAC addresses and prevent Layer-2 switching loops.",
+        "To inspect HTTP/application traffic and help block web attacks."
+      ],
+      "correctAnswer": "To inspect HTTP/application traffic and help block web attacks.",
+      "explanation": "A WAF operates at the application layer and can protect websites and APIs.",
+      "sourceReference": "questions.pdf#Q88"
+    },
+    {
+      "id": "q89",
+      "originalNumber": 89,
+      "question": "What is a forward proxy commonly used for?",
+      "options": [
+        "To act on behalf of clients when they access external services.",
+        "To receive inbound requests on behalf of backend servers.",
+        "To distribute incoming requests across multiple backend servers.",
+        "To translate private source addresses into public addresses at the network edge."
+      ],
+      "correctAnswer": "To act on behalf of clients when they access external services.",
+      "explanation": "It can provide policy enforcement, filtering, logging or caching for outbound requests.",
+      "sourceReference": "questions.pdf#Q89"
+    },
+    {
+      "id": "q90",
+      "originalNumber": 90,
+      "question": "What is a reverse proxy?",
+      "options": [
+        "A service that resolves hostnames and returns DNS records to clients.",
+        "A proxy that receives requests on behalf of backend servers.",
+        "A proxy that acts on behalf of internal clients when accessing external services.",
+        "A device that forwards packets between networks using destination IP addresses."
+      ],
+      "correctAnswer": "A proxy that receives requests on behalf of backend servers.",
+      "explanation": "It can route requests, terminate TLS, provide protection and hide backend infrastructure.",
+      "sourceReference": "questions.pdf#Q90"
+    },
+    {
+      "id": "q91",
+      "originalNumber": 91,
+      "question": "What does a load balancer do?",
+      "options": [
+        "Inspects application requests and blocks malicious HTTP payloads only.",
+        "Maintains the routing table between different autonomous systems.",
+        "Distributes incoming requests across multiple backend servers.",
+        "Translates every client IP address into a different public address."
+      ],
+      "correctAnswer": "Distributes incoming requests across multiple backend servers.",
+      "explanation": "It improves scalability and availability by directing traffic to healthy backends.",
+      "sourceReference": "questions.pdf#Q91"
+    },
+    {
+      "id": "q92",
+      "originalNumber": 92,
+      "question": "What is an access point used for?",
+      "options": [
+        "To route traffic between separate IP networks using Layer-3 decisions.",
+        "To translate private IPv4 addresses into a shared public address.",
+        "To provide encrypted remote command-line access to network devices.",
+        "To connect wireless clients to a wired network."
+      ],
+      "correctAnswer": "To connect wireless clients to a wired network.",
+      "explanation": "It provides Wi-Fi access and bridges wireless devices into the network.",
+      "sourceReference": "questions.pdf#Q92"
+    },
+    {
+      "id": "q93",
+      "originalNumber": 93,
+      "question": "What is north-south traffic?",
+      "options": [
+        "Traffic entering or leaving a network or data center.",
+        "Traffic moving between systems or services inside a network or data center.",
+        "Traffic exchanged only between devices in the same VLAN.",
+        "Traffic sent between two interfaces on the same physical server."
+      ],
+      "correctAnswer": "Traffic entering or leaving a network or data center.",
+      "explanation": "Examples include a user reaching a public web service or a server accessing an external API.",
+      "sourceReference": "questions.pdf#Q93"
+    },
+    {
+      "id": "q94",
+      "originalNumber": 94,
+      "question": "What is east-west traffic?",
+      "options": [
+        "Traffic sent from a private network to a public DNS resolver only.",
+        "Traffic moving between systems or services inside a network or data center.",
+        "Traffic entering or leaving a network or data center.",
+        "Traffic exchanged exclusively between a client and its default gateway."
+      ],
+      "correctAnswer": "Traffic moving between systems or services inside a network or data center.",
+      "explanation": "Examples include application servers communicating with databases.",
+      "sourceReference": "questions.pdf#Q94"
+    },
+    {
+      "id": "q95",
+      "originalNumber": 95,
+      "question": "Which Linux command is commonly used to test basic IP reachability?",
+      "options": [
+        "`ss`.",
+        "`ip neigh`.",
+        "`ping`.",
+        "`dig`."
+      ],
+      "correctAnswer": "`ping`.",
+      "explanation": "It sends ICMP echo requests and reports replies, packet loss and round-trip time; blocked ICMP does not always mean a host is down.",
+      "sourceReference": "questions.pdf#Q95"
+    },
+    {
+      "id": "q96",
+      "originalNumber": 96,
+      "question": "Which tool displays the Layer-3 path packets take toward a destination?",
+      "options": [
+        "`ping` (or `fping`).",
+        "`dig` (or `nslookup`).",
+        "`ss` (or `netstat`).",
+        "`traceroute` (or `tracepath`)."
+      ],
+      "correctAnswer": "`traceroute` (or `tracepath`).",
+      "explanation": "It helps identify where routing along a path may be failing.",
+      "sourceReference": "questions.pdf#Q96"
+    },
+    {
+      "id": "q97",
+      "originalNumber": 97,
+      "question": "Which tool can continuously measure path quality and latency, combining ping and traceroute-style information?",
+      "options": [
+        "`mtr`.",
+        "`tcpdump`.",
+        "`iperf3`.",
+        "`ethtool`."
+      ],
+      "correctAnswer": "`mtr`.",
+      "explanation": "It is useful for observing loss and latency across hops over time.",
+      "sourceReference": "questions.pdf#Q97"
+    },
+    {
+      "id": "q98",
+      "originalNumber": 98,
+      "question": "Which command-line tool is commonly used to query DNS records?",
+      "options": [
+        "`ping` (also `fping`).",
+        "`dig` (also `nslookup`).",
+        "`ip route` (also `route`).",
+        "`ss` (also `netstat`)."
+      ],
+      "correctAnswer": "`dig` (also `nslookup`).",
+      "explanation": "It helps separate DNS-resolution problems from routing or application problems.",
+      "sourceReference": "questions.pdf#Q98"
+    },
+    {
+      "id": "q99",
+      "originalNumber": 99,
+      "question": "A service should be reachable only from the same VM, not from other computers. Which bind address should it use?",
+      "options": [
+        "The VM's public IPv4 address.",
+        "`255.255.255.255`.",
+        "`127.0.0.1`.",
+        "`0.0.0.0`."
+      ],
+      "correctAnswer": "`127.0.0.1`.",
+      "explanation": "Loopback binding restricts the service to the local host. Binding to `0.0.0.0` listens on all IPv4 interfaces.",
+      "sourceReference": "questions.pdf#Q99"
+    },
+    {
+      "id": "q100",
+      "originalNumber": 100,
+      "question": "You run `python3 -m http.server 8000 --bind 127.0.0.1` and `python3 -m http.server 8080` on a host. Which is normally reachable from another computer, assuming firewall rules allow it?",
+      "options": [
+        "Port 8000 only, because explicitly binding to loopback exposes it on every interface.",
+        "Both ports, because Python's HTTP server always listens on all interfaces regardless of bind options.",
+        "Neither port, because Python's built-in HTTP server accepts only local connections.",
+        "Port 8080."
+      ],
+      "correctAnswer": "Port 8080.",
+      "explanation": "The first server listens only on loopback. The second normally binds to all interfaces, making it reachable via the host's network IP.",
+      "sourceReference": "questions.pdf#Q100"
+    }
+  ]
+}

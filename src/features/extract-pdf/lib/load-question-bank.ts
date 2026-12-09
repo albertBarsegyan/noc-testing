@@ -52,7 +52,13 @@ export async function loadQuestionBank(extracted: Question[]) {
   })
   for (const item of bank.questions) {
     if (!extracted.some((question) => question.originalNumber === item.originalNumber)) {
-      issues.push(`Q${item.originalNumber} is in questions.json but was not extracted from the PDF.`)
+      // Questions added after the source PDF are supplemental practice items.
+      // They carry their own choices and can be included directly in the quiz.
+      if (item.originalNumber > Math.max(...extracted.map((question) => question.originalNumber))) {
+        merged.push({ ...item, sourceReference: item.sourceReference ?? 'Supplemental question bank', verificationNeeded: false })
+      } else {
+        issues.push(`Q${item.originalNumber} is in questions.json but was not extracted from the PDF.`)
+      }
     }
   }
   for (const group of bank.groups) {
